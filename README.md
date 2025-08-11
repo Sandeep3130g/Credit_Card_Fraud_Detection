@@ -40,12 +40,12 @@ The dataset contains anonymized credit card transactions labeled as fraud or leg
    - Exporting the model for future predictions 🚀
 
 ## 📈 Results
-- Best Model: **[Your Best Model Here]**  
-- ROC-AUC Score: **[Your Score Here]**  
-- Precision / Recall / F1-Score: **[Your Scores Here]**
+- Best Model: Logistic Regression  
+- Accuracy : **99.87%**  
+- Precision : **77%**
 
 ## 💻 How to Run
-
+```
 # Clone the repo
 git clone https://github.com/yourusername/credit-card-fraud-detection.git
 
@@ -57,7 +57,7 @@ pip install -r requirements.txt
 
 # Launch Jupyter notebook
 jupyter notebook CreditCardFraudDetection.ipynb
-
+```
 # 🌟 Future Work
 
 Real-time fraud detection system ⏱️
